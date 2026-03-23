@@ -62,7 +62,15 @@ pipeline {
 
         stage('Install & Test') {
 
-            agent { docker 'node:22-alpine' }
+            agent {
+
+                docker {
+
+                    image 'node:22-alpine'
+
+                }
+
+            }
 
             steps {
 
